@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+# generated results and intermediate files
+*.json
+*.pkl
+*.npz
+*.log
+# data (obtained or generated as described in README.md)
+data/*
+!data/README.md
+# Tennessee Eastman simulator build products and outputs
+tep_simulator/tesim
+tep_simulator/*.o
+tep_simulator/teprob.f
+*.dat
